@@ -3,29 +3,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hijri Reminders – yearly reminders on Hijri dates</title>
 <meta name="description" content="Hijri Reminders is a private Android app for yearly reminders on Hijri (Islamic calendar) dates: births, deaths, Behriaam and more. Your data stays on your phone, with optional backup to your own Google Drive.">
+<link rel="canonical" href="https://metrolabs.in/hijri-reminders/">
+<meta property="og:title" content="Hijri Reminders"><meta property="og:description" content="A private Android app for yearly reminders on Hijri dates.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://metrolabs.in/hijri-reminders/">
+<meta property="og:image" content="https://metrolabs.in/hijri-reminders/icon-192.png">
 <link rel="icon" href="icon-192.png">
-<style>
-body{font-family:system-ui,-apple-system,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:24px 20px 64px;line-height:1.6;color:#1b1c1c}
-h1{color:#0E6B58;font-size:1.8rem} h2{margin-top:2rem;font-size:1.2rem;color:#0E6B58}
-code{background:#eaf4f1;padding:1px 5px;border-radius:4px} a{color:#0E7A64}
-nav a{margin-right:16px}
-.hero{display:flex;gap:16px;align-items:center} .hero img{width:72px;height:72px;border-radius:16px}
-@media (prefers-color-scheme:dark){body{background:#111414;color:#e2e3e2} h1,h2,a{color:#7FD3BE} code{background:#1c2a27}}
-</style></head><body>
-<nav><a href="/">Metrolabs</a><a href="index.html">Home</a><a href="privacy-policy.html">Privacy policy</a></nav>
-<div class="hero"><img src="icon-192.png" alt="Hijri Reminders icon"><h1>Hijri Reminders</h1></div>
-<p><strong>Hijri Reminders is an Android app for yearly reminders on Hijri (Islamic calendar) dates.</strong> Births, deaths, Behriaam and other community dates repeat every Hijri year, but fall on a different Gregorian date each time. You add a date once, and the app works out when it falls each year and reminds you in time. Everything is stored on your own phone. No account or sign-up is needed.</p>
-
-<h2>What the app does</h2>
-<ul>
-<li>Yearly reminders on a Hijri day and month, with alerts as early as you like (on the day, a day before, a week before…)</li>
-<li>Home screen with what's coming up next, and a calendar showing Hijri and Gregorian dates together</li>
-<li>Your own categories (Birth, Death, Behriaam, or any you add)</li>
-<li>Adjust the Hijri date by a day or two to match local moon sighting</li>
-<li>A guide to the twelve Hijri months: their significance, history and key days</li>
-<li>Optional backup to your own Google Drive</li>
-</ul>
-
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<style>:root{--brand:#3A3F8F;--brand-dark:#B4B9F5;--hero:#191C48;--hero-ink:#fff;--pop:#F4C453;--pop-ink:#191C48;--end:#191C48;--tint:#F1F1FA}</style>
+</head><body>
+<div class="hero"><div class="wrap">
+<nav class="nav"><a class="home" href="/">Metrolabs</a><a href="#features">Features</a><a href="privacy-policy.html">Privacy policy</a></nav>
+<div class="hero-in">
+<div class="hero-text">
+<div class="brand"><img src="icon-192.png" width="52" height="52" alt="">Hijri Reminders</div>
+<h1>Remember every Hijri date</h1>
+<p class="lead">Births, deaths, Behriaam and other dates move through the Gregorian year. Add each one once, and the app reminds you in time, every year.</p>
+<!-- When the app is live on Google Play, replace the span and note below with:
+<a class="store" href="https://play.google.com/store/apps/details?id=in.metrolabs.hijri_reminders">Get it on Google Play</a>
+and do the same at the end of the page. -->
+<span class="store soon">Coming soon to Google Play</span>
+<p class="store-note">For Android phones. No account or sign-up.</p>
+</div>
+<div class="duo">
+<figure class="phone"><img src="images/4-months.webp" width="720" height="1600" alt="Islamic months screen: day 20 of Rajab 1448, with a coloured tile for each month"></figure>
+<figure class="phone"><img src="images/1-home.webp" width="720" height="1600" alt="Home screen on 20 Rajab 1448: Yusuf's birthday is in 4 days, with more family dates below"></figure>
+</div>
+</div></div></div>
+<main>
+<section class="look" aria-labelledby="look"><div class="wrap">
+<h2 id="look">Both calendars, side by side</h2>
+<p class="sub">You choose the Hijri day and month. The app works out the Gregorian date for each year.</p>
+<div class="shots" tabindex="0" role="group" aria-label="Screenshots">
+<figure><div class="phone"><img src="images/2-calendar.webp" width="720" height="1600" loading="lazy" alt="Calendar of Rajab 1448 with the Gregorian date under each Hijri day and the month's reminders below"></div><figcaption>Each Hijri month, with Gregorian dates under the days.</figcaption></figure>
+<figure><div class="phone"><img src="images/3-reminder.webp" width="720" height="1600" loading="lazy" alt="Editing a death anniversary on 3 Shaban, with alerts one week and one day before"></div><figcaption>See the next date as you set up a reminder and its alerts.</figcaption></figure>
+<figure><div class="phone"><img src="images/5-story.webp" width="720" height="1600" loading="lazy" alt="The story of Shaban: what the name means, when it begins and its history"></div><figcaption>Read the meaning and history of each month.</figcaption></figure>
+<figure><div class="phone"><img src="images/6-urdu.webp" width="720" height="1600" loading="lazy" alt="The home screen in Urdu, laid out from right to left"></div><figcaption>The whole app in Urdu, one tap away.</figcaption></figure>
+</div></div></section>
+<section id="features"><div class="wrap">
+<h2>Made for the dates your family keeps</h2>
+<ul class="features">
+<li><h3>Alerts in good time</h3><p>Be reminded on the day, a day before, a week before, or up to 60 days ahead. Set as many alerts as you need.</p></li>
+<li><h3>What is coming up next</h3><p>The home screen shows today's Hijri date, the next reminder and how many days are left.</p></li>
+<li><h3>Your own categories</h3><p>Use Birth, Death and Behriaam, or add your own with a colour and an icon.</p></li>
+<li><h3>Follows your moon sighting</h3><p>Dates follow the Umm al-Qura calendar. Shift them by a day or two to match your community.</p></li>
+<li><h3>A guide to the twelve months</h3><p>Read about the significance, history and key days of each Hijri month.</p></li>
+<li><h3>Backup you own</h3><p>Turn on backup to your own Google Drive, and restore it on a new phone.</p></li>
+</ul></div></section>
+<section class="plain"><div class="wrap cols">
+<div>
 <h2>How Hijri Reminders uses Google data</h2>
 <p>Hijri Reminders uses Google sign-in for one purpose only: to back up and restore your reminders in your own Google Drive, if you turn backup on.</p>
 <ul>
@@ -33,10 +59,16 @@ nav a{margin-right:16px}
 <li>Your email address is shown in the app so you know which account holds your backups.</li>
 </ul>
 <p>Hijri Reminders cannot see any other files in your Drive. Backups go directly from your phone to your Drive and are never sent to the developer or anyone else. Data from Google APIs is not used for advertising, is not sold, and is not used to train AI models. Full details are in the <a href="privacy-policy.html">privacy policy</a>.</p>
-
+</div>
+<div>
 <h2>Privacy</h2>
 <p>No account with us, no ads, no analytics and no tracking. Reminders and alerts are handled entirely on your phone. You can remove the app's access to your Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-
-<h2>Contact</h2>
-<p><strong>support@metrolabs.in</strong></p>
+</div>
+</div></section>
+<section class="end"><div class="wrap">
+<h2>Add a date once. Keep it every year.</h2>
+<span class="store soon">Coming soon to Google Play</span>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Metro Enterprises</span><a href="mailto:support@metrolabs.in">support@metrolabs.in</a><a href="/">Metrolabs</a><a href="privacy-policy.html">Privacy policy</a></div></footer>
 </body></html>
